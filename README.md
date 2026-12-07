@@ -8,6 +8,8 @@ student and aspiring software developer based in Indore, Madhya Pradesh, India.
 The site presents a short introduction, technical skills, selected work, education and
 contact details with a focus on clarity, typography and motion.
 
+![Portfolio preview](./assets/preview.png)
+
 ## Live demo
 
 **https://rounak-banjariya.netlify.app/**
