@@ -40,7 +40,6 @@ contact details with a focus on clarity, typography and motion.
 │  └─ index-*.js           # compiled behaviour
 ├─ favicon.svg
 ├─ profile-cutout.webp     # hero portrait
-├─ profile.jpg             # image fallback
 ├─ netlify.toml            # Netlify config
 ├─ .nojekyll               # serve assets correctly on GitHub Pages
 └─ README.md
