@@ -1,12 +1,15 @@
 # Rounak Banjariya — Portfolio
 
 [![Live site](https://img.shields.io/badge/live-rounak--banjariya.netlify.app-1f3dff?style=flat-square)](https://rounak-banjariya.netlify.app/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-14804a?style=flat-square)](./LICENSE)
+[![Made with HTML, CSS & JavaScript](https://img.shields.io/badge/HTML-CSS-JavaScript-f5a623?style=flat-square)](#tech-stack)
 
-A dark, editorial portfolio for **Rounak Banjariya** — Computer Science & Engineering
-student and aspiring software developer based in Indore, Madhya Pradesh, India.
+A dark, editorial portfolio for **Rounak Banjariya** — Computer Science &
+Engineering student and aspiring software developer based in Indore, Madhya
+Pradesh, India.
 
-The site presents a short introduction, technical skills, selected work, education and
-contact details with a focus on clarity, typography and motion.
+The site presents an introduction, technical skills, selected work, education and
+contact details with a focus on typography, motion and clarity.
 
 ![Portfolio preview](./assets/preview.png)
 
@@ -14,50 +17,78 @@ contact details with a focus on clarity, typography and motion.
 
 **https://rounak-banjariya.netlify.app/**
 
-## Highlights
+## Table of contents
 
-- Custom dark theme with an editorial serif display face
-- Halftone portrait treatment
-- Responsive layout from small phones to wide desktop
-- Motion that respects `prefers-reduced-motion`
+- [Features](#features)
+- [Tech stack](#tech-stack)
+- [Getting started](#getting-started)
+- [Project structure](#project-structure)
+- [Deployment](#deployment)
+- [License](#license)
+- [Contact](#contact)
+
+## Features
+
+- Dark, editorial theme with an Instrument Serif display face
+- Halftone portrait treatment and subtle scroll motion
+- Fully responsive — from 320 px phones to wide desktops
+- Respects `prefers-reduced-motion`
+- Custom `404` page and clean SEO metadata (Open Graph, Twitter, JSON-LD)
 - No framework runtime required — plain static HTML, CSS and JavaScript
 
 ## Tech stack
 
-| Layer      | Choice                                      |
-| ---------- | ------------------------------------------- |
-| Markup     | HTML5                                       |
-| Styling    | Modern CSS (custom properties, grid, flex)  |
-| Behaviour  | JavaScript (bundled)                        |
+| Layer      | Choice                                     |
+| ---------- | ------------------------------------------ |
+| Markup     | HTML5                                      |
+| Styling    | Modern CSS (custom properties, grid, flex) |
+| Behaviour  | JavaScript (bundled)                       |
 | Typography | Instrument Serif · DM Sans · JetBrains Mono |
+| Local dev  | Node.js static server (zero dependencies)  |
+
+## Getting started
+
+This repository contains the production build, so there is **no build step**.
+You only need Node.js to serve the files locally.
+
+```bash
+# start the zero-dependency static server
+npm start
+# → http://localhost:5173
+```
+
+Prefer something you already have? Any static server works:
+
+```bash
+npx serve .
+```
+
+> Opening `index.html` directly with `file://` will not work because the site
+> uses JavaScript modules; it must be served over HTTP.
 
 ## Project structure
 
 ```text
 .
 ├─ index.html              # entry document
-├─ 404.html                # fallback for static hosting
+├─ 404.html                # custom not-found page
+├─ server.mjs              # zero-dependency local server
 ├─ assets/
 │  ├─ index-*.css          # compiled styles
-│  └─ index-*.js           # compiled behaviour
-├─ favicon.svg
+│  ├─ index-*.js           # compiled behaviour
+│  └─ preview.png          # README preview image
 ├─ profile-cutout.webp     # hero portrait
-├─ netlify.toml            # Netlify config
-├─ .nojekyll               # serve assets correctly on GitHub Pages
+├─ favicon.svg
+├─ robots.txt
+├─ sitemap.xml
+├─ netlify.toml            # Netlify configuration
+├─ .nojekyll               # correct asset serving on GitHub Pages
+├─ .editorconfig
+├─ LICENSE
 └─ README.md
 ```
 
-## Run locally
-
-The site uses JavaScript modules and must be served over HTTP (not opened as a file):
-
-```bash
-npx serve .
-```
-
-Then open the URL printed in the terminal.
-
-## Deploy
+## Deployment
 
 ### Netlify
 
@@ -78,6 +109,11 @@ Then open the URL printed in the terminal.
 2. Framework preset: **Other**.
 3. Build command: empty · Output directory: `.`
 
+## License
+
+Released under the [MIT License](./LICENSE).
+© 2026 Rounak Banjariya.
+
 ## Contact
 
 - **Email** — [Ronakbanjariya843@gmail.com](mailto:Ronakbanjariya843@gmail.com)
@@ -86,4 +122,4 @@ Then open the URL printed in the terminal.
 
 ---
 
-© Rounak Banjariya · Indore, India
+Built with care in Indore, India.

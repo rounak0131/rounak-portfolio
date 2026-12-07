@@ -1,0 +1,25 @@
+{
+  "name": "rounak-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dark, editorial portfolio of Rounak Banjariya — Computer Science & Engineering student and aspiring software developer.",
+  "homepage": "https://rounak-banjariya.netlify.app/",
+  "scripts": {
+    "start": "node server.mjs",
+    "preview": "node server.mjs"
+  },
+  "keywords": [
+    "portfolio",
+    "personal-portfolio",
+    "portfolio-website",
+    "frontend",
+    "html",
+    "css",
+    "javascript",
+    "dark-theme",
+    "responsive-design",
+    "web-development"
+  ],
+  "author": "Rounak Banjariya (https://github.com/rounak0131)",
+  "license": "MIT"
+}

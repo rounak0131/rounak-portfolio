@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rounak-banjariya.netlify.app/sitemap.xml
