@@ -2,7 +2,9 @@
 
 [![Live site](https://img.shields.io/badge/live-rounak--banjariya.netlify.app-1f3dff?style=flat-square)](https://rounak-banjariya.netlify.app/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-14804a?style=flat-square)](./LICENSE)
-[![Made with HTML, CSS & JavaScript](https://img.shields.io/badge/HTML-CSS-JavaScript-f5a623?style=flat-square)](#tech-stack)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 A dark, editorial portfolio for **Rounak Banjariya** — Computer Science &
 Engineering student and aspiring software developer based in Indore, Madhya
