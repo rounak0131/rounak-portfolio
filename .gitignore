@@ -1,0 +1,12 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archives (keep the repo clean)
+*.zip
+
+# Local tooling
+.netlify
+.vscode/*
+!.vscode/extensions.json
